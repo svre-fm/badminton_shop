@@ -8,7 +8,7 @@ A simulated e-commerce web app for badminton equipment focusing on relational da
 
 ---
 
-## 1. Clone the Repository
+## Clone the Repository
 
 Clone the project on Ubuntu and navigate to the project directory.
 
@@ -17,7 +17,7 @@ git clone https://github.com/svre-fm/badminton_shop.git
 cd badminton_shop
 ```
 
-## 2. Create the Environment File
+## Create the Environment File
 
 Copy `.env.example` to `.env`.
 
@@ -25,7 +25,7 @@ Copy `.env.example` to `.env`.
 cp .env.example .env
 ```
 
-## 3. Install PHP Dependencies
+## Install PHP Dependencies
 
 Install the required PHP packages using Composer.
 
@@ -35,7 +35,7 @@ docker run --rm -u "$(id -u):$(id -g)" \
   laravelsail/php84-composer:latest composer install --ignore-platform-reqs
 ```
 
-## 4. Start Docker Containers
+## Start Docker Containers
 
 Start the application and MySQL containers in detached mode.
 
@@ -43,7 +43,7 @@ Start the application and MySQL containers in detached mode.
 ./vendor/bin/sail up -d
 ```
 
-## 5. Generate the Application Key
+## Generate the Application Key
 
 Generate the Laravel application key.
 
@@ -51,7 +51,7 @@ Generate the Laravel application key.
 ./vendor/bin/sail artisan key:generate
 ```
 
-## 6. Install and Build Frontend Assets
+## Install and Build Frontend Assets
 
 Install the frontend dependencies, build the assets, and start the development server.
 
@@ -61,7 +61,7 @@ Install the frontend dependencies, build the assets, and start the development s
 ./vendor/bin/sail npm run dev
 ```
 
-## 7. Set Up the Database
+## Set Up the Database
 
 Run the database reset command to create and initialize the database tables.
 
